@@ -1,4 +1,5 @@
 .vscode
 .DS_Store
+/practices/data
 .idea
 /datasets/
