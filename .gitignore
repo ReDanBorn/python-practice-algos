@@ -1,3 +1,5 @@
 .vscode
 .DS_Store
 /practices/data
+/datasets/
+/636-02/catboost_info/
